@@ -5,7 +5,7 @@
 Built for the Alpic GTM Engineer exercise, Part 1 (Baptiste Wuilbaut, 18 Dec 2026).
 
 **What's in this repository**
-- `out/final_leads.csv`: the **12 verified leads** (name, role, company, signal with link and date, why now, best channel).
+- `final_leads.csv`: the **12 verified leads** (name, role, company, signal with link and date, why now, best channel).
 - `OUTREACH.md`: the channel, the 3-touch sequence, a real first message for lead #1 and the success metrics.
 - `DECISIONS.md`: how each filter was decided, tested by hand and corrected.
 - `workflow.py`: the workflow (Python, standard library only).
