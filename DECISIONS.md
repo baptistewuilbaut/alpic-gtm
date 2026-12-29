@@ -14,7 +14,7 @@ Manual checks broke several of them, and each fix made the list sharper.
 | Platform blocklist + Tranco top-500 excluded | 394 | Shared-platform subdomains, giants |
 | Dated event this month | 267 | Routine updates (no `first_listing`, `remote_launch` or `host_change`) |
 | B2B or devtool | 127 | Consumer, agencies, MCP vendors, uncertain cases |
-| Corroborated launch | 48 | No dated MCP page on their own site, no Show HNd |
+| Corroborated launch | 48 | No dated MCP page on their own site, no Show HN |
 | Announcement date checked | **17 hot** | Stale pages, SEO listicles |
 | Human review | **12 leads** | 11 of the 17 hot accounts + PlanetScale (added by hand). Of the other 6: 2 false positives, 1 launch with no identifiable owner, 3 not reviewed |
 
@@ -43,7 +43,7 @@ I did not want 1,000 accounts, because they wouldn’t be the hottest
 I did not want 10 accounts either, because I wanted some margin
 
 ⇒ I targeted 30-50 qualified accounts, and the top 10-15 are to be contacted. 
-I used strict filters to reduce the numer of accounts, and then I ranked the prospects based on their score.
+I used strict filters to reduce the number of accounts, and then I ranked the prospects based on their score.
 
 ## 2. Some mistakes that made me narrow the scope
 
@@ -105,11 +105,7 @@ This reduced the number from 48 to 17.
 
 GitHub top committer gave a name for 8 out of the 17 accounts found, and it was rarely the decision-maker. 
 
-⇒ I understood the announcement’s byline is the best owner. I extracted it automatically, and 14 out of the 17 were named. 
-I checked these people’s LinkedIn profiles by hand for the final list. 
-
-⇒ I understood the announcement’s byline is the best owner. I extracted it automatically, and 14 out of the 17 were named. 
-I checked these people’s LinkedIn profiles by hand for the final list. 
+⇒ The announcement's byline is a better starting point than GitHub, but not enough on its own: it gave a real person for 9 of the 17. I completed and corrected the contacts from other public sources
 
 **Question 2 : What goes in the first message ?** 
 
