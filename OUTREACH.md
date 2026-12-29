@@ -11,7 +11,7 @@ I pick the channel from where the person already speaks in public:
 - **Engineer active on X or GitHub:** a reply to the launch on X, then a DM.
 - **Open-source project:** GitHub Discussions or Discord, never an unsolicited issue.
 
-The sender is a named Alpic person with technical credibility (Frédéric, CTO, or Nikolay, COO). Volume stays low: 10 to 12 people a week, each checked by hand. No automated sequences.
+The sender is a named Alpic person with technical credibility (Frédéric, CTO, or Nikolay, COO). Volume stays low: 10 to 12 messages a week (about 15 hot accounts a month, three touches each), each checked by hand.
 
 ## Sequence
 
@@ -47,8 +47,8 @@ Targets for the first six weeks:
 
 | Metric | Target |
 |---|---|
-| Hot accounts reviewed per week | 15 |
-| First messages sent per week | 10 to 12 |
+| Hot accounts reviewed per month | 15 |
+| Messages sent per week (all touches) | 10 to 12 |
 | Reply rate (D0 to D+7) | ≥ 25% |
 | Replies that turn into a call or Tracks early access | ≥ 1 in 3 |
 | Signal precision (hot accounts confirmed by hand) | ≥ 70% (today 12 of the 14 reviewed hot accounts) |
