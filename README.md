@@ -2,15 +2,11 @@
 
 > Every month, find the B2B SaaS and devtool companies that **just invested in how AI agents find and use them**, and reach the person who shipped it with a diagnosis, not a pitch.
 
-Built for the Alpic GTM Engineer exercise, Part 1 (Baptiste Wuilbaut, 18 Dec 2026).
-
 **What's in this repository**
 - `final_leads.csv`: the **12 verified leads** (name, role, company, signal with link and date, why now, best channel).
 - `OUTREACH.md`: the channel, the 3-touch sequence, a real first message for lead #1 and the success metrics.
 - `DECISIONS.md`: how each filter was decided, tested by hand and corrected.
 - `workflow.py`: the workflow (Python, standard library only).
-- `out/`: the other outputs of the run (`hot_leads.csv`, `pipeline.csv`, `review.csv`, `funnel.json`, `validation.json`).
-- `post_stats/`: a separate script behind the Part 2 figures (full registry, no traffic filter, random sample of 1,200 sites).
 
 ---
 
@@ -50,7 +46,7 @@ Python 3.9+, nothing to install. The registry pull and the Tranco list are cache
 | Announcement date checked | **17 hot** | Stale pages, SEO listicles |
 | Human review | **12 leads** | 11 of the 17 hot accounts + PlanetScale (added by hand). Of the other 6: 2 false positives, 1 launch with no identifiable owner, 3 not reviewed |
 
-Enrichment for every account: MCP `initialize` handshake on the endpoint (open / OAuth / broken), hosting detected from response headers, `llms.txt` check, Show HN, announcement byline, GitHub top committer. The byline names the owner for 14 of the 17 hot accounts.
+Enrichment for every account: MCP `initialize` handshake on the endpoint (open / OAuth / broken), hosting detected from response headers, `llms.txt` check, Show HN, announcement byline, GitHub top committer. The byline gives a real person for 9 of the 17 hot accounts; the final contacts were chosen by hand.
 
 ## 4. Heat score (0-100)
 
@@ -84,7 +80,7 @@ The 4 B2B customers pass qualification, but **only 1 in 5 is in the registry**: 
 
 **Automatic (the script):** the registry pull, the filters, each company's history, the classification, the endpoint and hosting checks, `llms.txt`, Show HN, the announcement byline, the GitHub committer, the score and the "why now" sentence.
 
-**Manual (about 30 minutes a week):** reading each hot announcement to confirm it is a real launch, checking the person's role on LinkedIn, running the Alpic Scanner on the domain and writing the first message.
+**Manual :** reading each hot announcement to confirm it is a real launch, checking the person's role on LinkedIn, running the Alpic Scanner on the domain and writing the first message.
 
 ## 7. Limits and next steps
 
